@@ -17,16 +17,15 @@ def test_book_form_loads(client):
     assert client.get("/book").status_code == 200
 
 
-def test_post_booking_redirects_to_confirmation(client):
+def test_post_booking_redirects_to_thanks(client):
     resp = client.post(
         "/book",
         data={"name": "Ana", "day": "2026-12-24", "time": "19:00", "party": "2"},
     )
     assert resp.status_code == 302
-    assert resp.headers["Location"].endswith("/booking/1/confirmation")
+    assert resp.headers["Location"].endswith("/book/thanks")
 
 
-@pytest.mark.skip(reason="flaky")
 def test_party_size_must_be_positive(client):
     resp = client.post(
         "/book",
