@@ -42,4 +42,4 @@ ae201/               AE201 practice repositories (added by their tickets)
 - Branch name: `<key>/<slug>` in lowercase, for example `ae-34/create-harbor-lights-starter`.
 - Every commit message names the ticket key.
 - The pull request title starts with the key. Never commit to main. A human merges.
-- Tomrade's MCP server is configured as `tomrade` in `.mcp.json` (Claude Code) and `.codex/config.toml` (Codex).
+- Configure the `tomrade` MCP server locally in your own agent settings; its URL is machine-specific and not committed.

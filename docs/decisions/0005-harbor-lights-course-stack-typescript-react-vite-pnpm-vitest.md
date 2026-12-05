@@ -13,7 +13,7 @@ harbor-lights-course is empty and needs a bootstrap. It holds the Harbor Lights 
 
 ## Decision
 
-Same stack as the demo: TypeScript, React with Vite, pnpm (packageManager pinned in package.json), Vitest for tests, `tsc --noEmit` as lint. Scripts: dev, build, lint, test. Practice projects under ae201/ follow the same stack, each with its own package.json and README.
+Same stack as the demo: TypeScript, React with Vite, pnpm (packageManager pinned in package.json), Vitest for tests, `tsc -b` as lint. Scripts: dev, build, lint, test. Practice projects under ae201/ follow the same stack, each with its own package.json and README.
 
 ## Alternatives considered
 
@@ -21,4 +21,4 @@ Plain Vite with no framework; Node/Express server-rendered with npm.
 
 ## Consequences
 
-Students meet one toolchain across AE101 and AE201. The bootstrap pins pnpm and Node versions in the README. CI runs pnpm lint and pnpm test.
+Students meet one toolchain across AE101 and AE201. The bootstrap pins pnpm and Node versions in the README. CI runs pnpm lint, test and build; the Pages deploy runs on main (see 0006).
