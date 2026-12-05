@@ -1,0 +1,1 @@
+Merge pull request #11: Show entry counts for each race on the home page (ticket 17)

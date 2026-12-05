@@ -1,0 +1,1 @@
+Ticket 4: List open faults for the boatman

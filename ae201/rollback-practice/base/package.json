@@ -1,0 +1,19 @@
+{
+  "name": "boat-repair-practice",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "lint": "tsc -b",
+    "test": "vitest run",
+    "gate:1": "node gates/gate-1.ts",
+    "gate:2": "node gates/gate-2.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "~7.0.2",
+    "vitest": "^5.1.2"
+  },
+  "packageManager": "pnpm@12.18.0",
+  "engines": { "node": ">=26" }
+}
