@@ -1,6 +1,6 @@
 ---
 title: "AE101 capstone and Harbor Lights use TypeScript"
-status: accepted
+status: superseded by 0007
 date: 2026-12-04
 areas: ["AE101 capstone stack","Harbor Lights starter repository"]
 ---

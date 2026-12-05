@@ -1,6 +1,6 @@
 ---
 title: "harbor-lights-course stack: TypeScript, React + Vite, pnpm, Vitest"
-status: accepted
+status: superseded by 0007
 date: 2026-12-05
 areas: ["harbor-lights-course stack","language","framework","package manager","tests","lint"]
 ---
