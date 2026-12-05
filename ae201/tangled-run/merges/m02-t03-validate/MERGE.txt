@@ -1,0 +1,1 @@
+Merge pull request #2: Validate an entry (ticket 3)

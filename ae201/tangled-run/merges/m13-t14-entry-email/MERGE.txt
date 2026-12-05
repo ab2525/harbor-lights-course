@@ -1,0 +1,1 @@
+Merge pull request #13: Send the email on entry (ticket 14)

@@ -1,0 +1,1 @@
+Merge pull request #6: Build the race draw (ticket 10)
