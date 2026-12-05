@@ -1,4 +1,6 @@
 body { font-family: sans-serif; margin: 2rem; }
-header { border-bottom: 1px solid #ccc; margin-bottom: 1rem; }
-header h1 { font-size: 1.5rem; margin: 0; }
+.site-header { background: #14324a; color: #fff; padding: 1.5rem; margin: -2rem -2rem 1rem; }
+.site-header h1 { font-size: 2rem; letter-spacing: 0.05em; margin: 0; }
+.site-header a { color: #f2c14e; }
+.button { background: #f2c14e; padding: 0.5rem 1rem; text-decoration: none; }
 form label { display: block; margin: 0.5rem 0; }
