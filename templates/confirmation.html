@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+{% block body %}
+<h2>Your table is booked</h2>
+<p>Name: {{ booking["name"] }}</p>
+<p>Date: {{ pretty_day }}</p>
+<p>Time: {{ booking["time"] }}</p>
+<p>Party size: {{ booking["party"] }}</p>
+{% endblock %}
