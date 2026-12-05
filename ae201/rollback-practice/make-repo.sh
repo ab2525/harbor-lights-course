@@ -23,4 +23,4 @@ for t in t02 t03 t04; do
   i=$((i + 1))
 done
 git tag gate-1
-echo "Built $dest on main, tagged gate-1. Next: cd $dest && pnpm install"
+echo "Built $dest on main, tagged gate-1. Next: cd $dest && python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt"

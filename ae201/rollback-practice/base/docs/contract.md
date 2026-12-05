@@ -1,12 +1,12 @@
 # Repair record contract (ticket 1)
 
-The register in `src/fleet.ts` and the booking in `src/booking.ts` already exist.
+The register in `src/fleet.py` and the booking in `src/booking.py` already exist.
 
 | Thing  | Fields |
 |--------|--------|
 | Boat   | `id`, `name`, `status`: `in service` or `out of service` |
-| Fault  | `id`, `boatId`, `text`, `reportedAt`, `status`: `open` or `fixed` |
-| Repair | `boatId`, `cost` (pounds), `recordedAt` |
+| Fault  | `id`, `boat_id`, `text`, `reported_at`, `status`: `open` or `fixed` |
+| Repair | `boat_id`, `cost` (pounds), `recorded_at` |
 
 Rules:
 
@@ -17,5 +17,5 @@ Rules:
 
 ## Names the later tickets use
 
-- `markOutOfService(boatId)` and `returnToService(boatId)`, both exported from `src/service.ts`
-- `recordRepair(boatId, cost)`, exported from `src/repairs.ts`
+- `mark_out_of_service(boat_id)` and `return_to_service(boat_id)`, both defined in `src/service.py`
+- `record_repair(boat_id, cost)`, defined in `src/repairs.py`

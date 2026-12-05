@@ -23,4 +23,4 @@ for m in "$here"/merges/*/; do
   commit "$msg" "$i"
   i=$((i + 1))
 done
-echo "Built $dest: $(git rev-list --count HEAD) commits on main. Next: cd $dest && pnpm install"
+echo "Built $dest: $(git rev-list --count HEAD) commits on main. Next: cd $dest && python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt"

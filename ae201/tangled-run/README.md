@@ -4,14 +4,15 @@ A finished 20-ticket run (regatta entries, [`../plans/regatta-entries.md`](../pl
 
 ## Make a copy
 
-Node 26+ and pnpm 12 (as in the root README), plus git.
+Python 3.14+ (as in the root README), plus git.
 
 ```sh
 sh make-clone.sh ~/work/tangled-run     # one copy; the folder must not exist yet
 cd ~/work/tangled-run
-pnpm install
-pnpm test && pnpm lint                  # both pass
-pnpm accept                             # fails: this is the symptom
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+pytest                                  # passes
+python acceptance.py                    # fails: this is the symptom
 ```
 
 The copy has its own README with the student steps. Hand students the copy, not this folder: `INSTRUCTOR-KEY.md` stays here. Students check out old merges and may damage a copy, so hand out a fresh one each term.

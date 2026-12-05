@@ -1,6 +1,6 @@
 # AE201 practice repositories
 
-Teaching material for AE201, Efficiency Techniques for Prolific Conductors. The course sources are the instructor package (Labs and rubrics, and Prepared materials). The stack is TypeScript, Vitest and pnpm (decisions 0002 and 0005); each project has its own `package.json` and README and is not part of the root app's lint, test or build.
+Teaching material for AE201, Efficiency Techniques for Prolific Conductors. The course sources are the instructor package (Labs and rubrics, and Prepared materials). The stack is Python with pytest (decision 0007, which supersedes 0002 and 0005); each project has its own `requirements.txt` and README and is not part of the root app's tests.
 
 | Folder | For | What it is |
 |--------|-----|-----------|

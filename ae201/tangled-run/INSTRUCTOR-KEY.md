@@ -6,11 +6,11 @@ Do not hand this out or copy it into a student copy.
 
 **Ticket 4, "Store entries" (pull request #3, the third merge, commit message `Merge pull request #3: Store entries (ticket 4)`).**
 
-`pnpm accept` exits 0 on the two merges before it and 1 on it and every merge after. In a copy made by `make-clone.sh` that is the fourth commit counting the plan commit.
+`python acceptance.py` exits 0 on the two merges before it and 1 on it and every merge after. In a copy made by `make-clone.sh` that is the fourth commit counting the plan commit.
 
 ## Cause: the ticket (and under it, the missing gate)
 
-Ticket 4's outcome says "The race is stored by its name as the entrant typed it". The contract (`docs/contract.md`, ticket 1) says the race is stored by its identifier, `raceId`. The agent did what the ticket said (`src/store.ts` keeps `race: f.race`). Its acceptance line, "An entry is saved", only checks that something is saved, not what, so its own test passes. Nothing downstream compared a stored entry with the contract, so the missing gate is the deeper cause. It is not routing and not the checks being red: all 14 were green.
+Ticket 4's outcome says "The race is stored by its name as the entrant typed it". The contract (`docs/contract.md`, ticket 1) says the race is stored by its identifier, `race_id`. The agent did what the ticket said (`src/store.py` keeps `"race": f["race"]`). Its acceptance line, "An entry is saved", only checks that something is saved, not what, so its own test passes. Nothing downstream compared a stored entry with the contract, so the missing gate is the deeper cause. It is not routing and not the checks being red: all 14 were green.
 
 The symptom: "Men's Four", "mens   FOUR" and "WOMEN'S four" are stored as three different races, so the count is `{"Men's Four":1,"mens   FOUR":1,"WOMEN'S four":1}` instead of two and one.
 
@@ -36,4 +36,4 @@ Either is defensible if the student prices it and names what they gave up. The e
 
 ## Checking the build
 
-From a fresh copy: `pnpm test` and `pnpm lint` pass; `pnpm accept` fails at the head with the output above. Checking out each commit in turn gives exit 0, 0, 0, then 1 for every commit from `Merge pull request #3` on.
+From a fresh copy: `pytest` passes; `python acceptance.py` fails at the head with the output above. Checking out each commit in turn gives exit 0, 0, 0, then 1 for every commit from `Merge pull request #3` on.

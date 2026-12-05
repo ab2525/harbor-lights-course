@@ -4,13 +4,14 @@ A boat repair log with stage one finished and tagged `gate-1`, and a stage two (
 
 ## Make a copy (one per student)
 
-Node 26+ and pnpm 12 (as in the root README), plus git.
+Python 3.14+ (as in the root README), plus git.
 
 ```sh
 sh make-repo.sh ~/work/boat-repair     # the folder must not exist yet
 cd ~/work/boat-repair
-pnpm install
-pnpm test && pnpm lint && pnpm gate:1  # all pass
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+pytest && python gates/gate_1.py        # both pass
 git tag                                # gate-1
 ```
 
