@@ -1,7 +1,14 @@
+from datetime import date
+
 from flask import Flask, redirect, render_template, request, url_for
 
 import config
 import db
+
+
+def fmt_date(iso):
+    d = date.fromisoformat(iso)
+    return d.strftime("%A %d %B %Y")
 
 
 def create_app(database=None):
@@ -21,19 +28,24 @@ def create_app(database=None):
             party = int(request.form["party"])
             if party < 1:
                 return "Party size must be at least 1.", 400
-            db.add_booking(
+            booking_id = db.add_booking(
                 app.config["DATABASE"],
                 request.form["name"],
                 request.form["day"],
                 request.form["time"],
                 party,
             )
-            return redirect(url_for("thanks"))
+            return redirect(url_for("confirmation", booking_id=booking_id))
         return render_template("book.html")
 
-    @app.route("/book/thanks")
-    def thanks():
-        return render_template("thanks.html")
+    @app.route("/booking/<int:booking_id>/confirmation")
+    def confirmation(booking_id):
+        booking = db.get_booking(app.config["DATABASE"], booking_id)
+        if booking is None:
+            return "No such booking.", 404
+        return render_template(
+            "confirmation.html", booking=booking, pretty_day=fmt_date(booking["day"])
+        )
 
     return app
 
