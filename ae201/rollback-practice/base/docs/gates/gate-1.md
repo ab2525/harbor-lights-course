@@ -2,7 +2,7 @@
 
 Evidence. Each line is something you do:
 
-1. Run `pnpm gate:1`: it reports a fault on a boat and looks for it in the boatman's list.
+1. Run `python gates/gate_1.py`: it reports a fault on a boat and looks for it in the boatman's list.
 2. Open the list yourself (`listOpenFaults()`) and confirm the fault shows the boat's name.
 3. Try to report a fault for a boat that is not on file and see it refused.
 
