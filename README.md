@@ -13,7 +13,10 @@ Requires Node 26+ and pnpm 12.
 
 ```sh
 pnpm install
-pnpm dev
+pnpm dev      # open the URL it prints; fill the form and press Book
+pnpm test
 ```
+
+The form is generated from `src/fields.ts`. `docs/seed-prompt.md` holds the demo tickets and `docs/lab-11-collision.md` reproduces the Lab 11 merge collision.
 
 See CLAUDE.md for commands, layout and conventions.
