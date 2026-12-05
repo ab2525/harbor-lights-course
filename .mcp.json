@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tomrade": {
+      "type": "http",
+      "url": "http://127.0.0.1:19090/mcp/de0fd791-a676-4a21-a020-400fd1a1c2dc"
+    }
+  }
+}
