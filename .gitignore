@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Machine-local Tomrade MCP config
+.mcp.json
+.codex/config.toml
