@@ -1,0 +1,1 @@
+Merge pull request #14: Send a reminder two days before (ticket 15)

@@ -1,0 +1,1 @@
+Merge pull request #4: Show a confirmation page (ticket 5)

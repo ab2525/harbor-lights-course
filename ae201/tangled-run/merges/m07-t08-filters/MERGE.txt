@@ -1,0 +1,1 @@
+Merge pull request #7: Add filters by race and by club (ticket 8)
