@@ -1,6 +1,6 @@
 ---
 title: "harbor-lights-course state, routing, CI and deployment shape"
-status: accepted
+status: superseded by 0007
 date: 2026-12-05
 areas: ["state management","routing","CI","deployment","harbor-lights-course stack"]
 ---

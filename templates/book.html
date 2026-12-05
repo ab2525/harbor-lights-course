@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block body %}
+<form method="post">
+  <label>Name <input name="name" required></label>
+  <label>Date <input name="day" type="date" required></label>
+  <label>Time <input name="time" type="time" required></label>
+  <label>Party size <input name="party" type="number" min="1" required></label>
+  <button type="submit">Book</button>
+</form>
+{% endblock %}

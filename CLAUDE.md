@@ -4,36 +4,34 @@ Teaching repositories for the Agentic Engineering courses. The root holds the Ha
 
 ## Stack (decisions in `docs/decisions/`)
 
-- TypeScript, to match the demo students watch (0002).
-- React 19 + Vite, pnpm, Vitest: the same toolchain as the demo (0005).
-- Lint is the type checker: `tsc -b` (the tsconfigs set `noEmit`) (0005).
-- State: React `useState`/`useReducer`, no state library (0006).
-- Routing: none, because there is one page. Add React Router when a ticket needs a second page (0006).
-- CI: GitHub Actions runs lint, test and build on pull requests and on main (0006).
-- Deployment: GitHub Pages from main, Vite `base: '/harbor-lights-course/'` (0006).
+- Python with Flask and SQLite, because it reads most easily for people new to code (0007, supersedes 0002 and 0005).
+- Tests: pytest. There is no separate lint step.
+- State: the SQLite database. Routing: Flask routes in `app.py`.
+- CI: GitHub Actions runs pytest on pull requests and on main.
+- No deployment: students run the app locally.
 
-Practice projects under `ae201/` use the same stack, each with its own `package.json` and README.
+Practice projects under `ae201/` use the same stack, each with its own `requirements.txt` and README.
 
 ## Commands
 
-Node 26+, pnpm 12 (pinned by `packageManager` in package.json).
+Python 3.14+.
 
 ```sh
-pnpm install
-pnpm dev      # local dev server
-pnpm lint     # tsc -b
-pnpm test     # vitest run
-pnpm build    # type-check, then vite build into dist/
+python3 -m venv .venv && . .venv/bin/activate
+pip install -r requirements.txt
+python app.py   # local dev server
+pytest
 ```
 
 ## Layout
 
 ```
-src/                 app source; tests sit next to the code as *.test.tsx
-public/              static files served as-is
-docs/decisions/      ADR-style decision notes
-.github/workflows/   ci.yml: checks, then the Pages deploy on main
-ae201/               AE201 practice repositories (added by their tickets)
+app.py, config.py, db.py, utils.py   the Flask app
+templates/, static/                  pages and styles
+tests/                               pytest tests (test_*.py)
+docs/decisions/                      ADR-style decision notes
+.github/workflows/                   ci.yml: pytest
+ae201/                               AE201 practice repositories (added by their tickets)
 ```
 
 ## Tomrade conventions
